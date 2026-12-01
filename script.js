@@ -52,10 +52,10 @@ const productosRespaldo = [
 
 async function cargarProductos() {
     try {
-        const respuesta = await fetch('https://dummyjson.com');
+        const respuesta = await fetch('productos.json');
         if (!respuesta.ok) throw new Error('Error en la respuesta');
-        const datos = await respuesta.json();
-        renderizarProductos(datos.products);
+        const productos = await respuesta.json();
+        renderizarProductos(productos);
     } catch (error) {
         renderizarProductos(productosRespaldo);
     }
@@ -153,7 +153,7 @@ function renderizarCarrito() {
 const formContacto = document.getElementById('form-contacto');
 const mensajeFormulario = document.getElementById('mensaje-formulario');
 
-formContacto.addEventListener('submit', async function (e) {
+formContacto.addEventListener('submit', function (e) {
     e.preventDefault();
 
     const nombre = document.getElementById('nombre').value.trim();
@@ -175,22 +175,8 @@ formContacto.addEventListener('submit', async function (e) {
         return;
     }
 
-    try {
-        const respuesta = await fetch(formContacto.action, {
-            method: 'POST',
-            body: new FormData(formContacto),
-            headers: { 'Accept': 'application/json' }
-        });
-
-        if (respuesta.ok) {
-            mostrarMensaje('¡Gracias por tu mensaje! Nos pondremos en contacto pronto.', 'green');
-            formContacto.reset();
-        } else {
-            mostrarMensaje('Hubo un problema al enviar el formulario. Revisá tu enlace de Formspree.', 'red');
-        }
-    } catch (error) {
-        mostrarMensaje('Error de conexión al enviar el formulario.', 'red');
-    }
+    mostrarMensaje('¡Datos válidos! Enviando solicitud...', 'green');
+    formContacto.submit();
 });
 
 function mostrarMensaje(texto, color) {
