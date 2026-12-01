@@ -30,7 +30,7 @@ header {
     top: 0;
     left: 0;
     z-index: 1000;
-    border-bottom: 1px solid  #824d10b3;
+    border-bottom: 1px solid #824d10b3;
 }
 
 .header-flex {
@@ -39,7 +39,6 @@ header {
     align-items: center;
     padding: 15px 0;
 }
-
 
 .logo-texto {
     display: flex;
@@ -50,16 +49,16 @@ header {
 }
 
 .menu-nav {
-    list-style:none;
+    list-style: none;
     display: flex;
-    gap: 30px;
+    gap: 20px;
 }
 
 .menu-nav a {
-    color:  #4a2c11;
-    text-decoration:none;
+    color: #4a2c11;
+    text-decoration: none;
     font-weight: 500;
-    font-size: 22px;
+    font-size: 18px;
     transition: color 0.2s ease;
 }
 
@@ -67,7 +66,6 @@ header {
     color: #0b0b0b; 
 }
 
-/* --- TIPOGRAFÍAS Y ELEMENTOS GENERALES --- */
 section {
     padding: 50px 0;
     scroll-margin-top: 100px; 
@@ -112,7 +110,6 @@ p.introduccion {
     background-color: #5c3a21;
 }
 
-/* --- HISTORIA DE MARLON --- */
 .seccion-marlon {
     background-color: #5c3a21a5; 
     border: 1px solid #eadecc;
@@ -136,7 +133,6 @@ p.introduccion {
 .marlon-texto h2 {
     color: #5a320c;
 }
-
 
 .grid {
     display: grid;
@@ -183,7 +179,6 @@ p.introduccion {
     color: #8B5A2B;
 }
 
-/* --- FORMULARIO--- */
 .seccion-contacto {
     border-top: 1px solid #eadecc;
     padding-top: 50px;
@@ -249,7 +244,6 @@ p.introduccion {
     background-color: #5c3a21;
 }
 
-
 footer {
     background-color: #4a2c11;
     color: #fcf9f5;
@@ -262,6 +256,119 @@ footer {
     text-align: center;
 }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #4a2c11;
+    outline-offset: 3px;
+}
+
+.productos-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.producto-card {
+    background-color: #ffffff;
+    border: 1px solid #efe6da;
+    border-radius: 12px;
+    padding: 20px;
+    flex: 1 1 250px;
+    max-width: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.producto-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.producto-precio {
+    font-size: 20px;
+    font-weight: 700;
+    color: #8B5A2B;
+}
+
+.seccion-carrito {
+    background-color: #fcf9f5;
+    border: 1px solid #eadecc;
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+.item-carrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #efe6da;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.controles-cantidad {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-cant {
+    background-color: #8B5A2B;
+    color: white;
+    border: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-eliminar {
+    background-color: #b83b3b;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.carrito-resumen {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-secundario {
+    background-color: #6e543f;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.video-contenedor iframe {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.mensaje-estado {
+    margin-top: 15px;
+    font-weight: 500;
+    text-align: center;
+}
 
 @media (max-width: 768px) {
     body {
@@ -274,10 +381,21 @@ footer {
         flex-direction: column; 
         gap: 15px;
     }
+    .menu-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .menu-nav a {
+        font-size: 16px;
+    }
     h1 {
         font-size: 32px;
     }
     .seccion-marlon {
+        padding: 20px;
+    }
+    .formulario {
         padding: 20px;
     }
 }

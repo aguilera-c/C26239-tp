@@ -1,0 +1,44 @@
+[
+    {
+        "id": 101,
+        "title": "Bolsa de Alimento Balanceado (3kg)",
+        "description": "Donación directa de alimento nutritivo para nuestros perros y gatos rescatados.",
+        "price": 8500,
+        "thumbnail": "alimento.jpg"
+    },
+    {
+        "id": 102,
+        "title": "Collar y Correa Solidaria",
+        "description": "Set reforzado con chapa identificatoria. Tu compra financia vacunas del refugio.",
+        "price": 4500,
+        "thumbnail": "collar.jpg"
+    },
+    {
+        "id": 103,
+        "title": "Cama Acolchada Suave",
+        "description": "Ideal para el descanso de mascotas mayores como Catalina o Nerón.",
+        "price": 12000,
+        "thumbnail": "cama.jpg"
+    },
+    {
+        "id": 104,
+        "title": "Kit de Pipeta y Antiparasitario",
+        "description": "Aporte veterinario mensual para mantener sanos a todos nuestros rescatados.",
+        "price": 3800,
+        "thumbnail": "pipeta.jpg"
+    },
+    {
+        "id": 105,
+        "title": "Rascador y Juguete Felino",
+        "description": "Diversión asegurada para gatitos mientras colaborás con el mantenimiento del hogar.",
+        "price": 6200,
+        "thumbnail": "rascador.jpg"
+    },
+    {
+        "id": 106,
+        "title": "Taza Oficial Patitas a Salvo",
+        "description": "Taza de cerámica edición Marlon. El 100% se destina a cirugías y castraciones.",
+        "price": 5000,
+        "thumbnail": "taza.jpg"
+    }
+]
